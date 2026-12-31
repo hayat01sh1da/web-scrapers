@@ -1,5 +1,5 @@
 ast_serialize==0.13.1
-attrs==26.1.0
+attrs==26.2.0
 autoflake8==0.4.1
 autopep8==2.4.0
 certifi==2026.11.20
